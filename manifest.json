@@ -1,0 +1,512 @@
+{
+  "title": "白银之城：焚尽灰姑娘",
+  "subtitle": "她们是“辛德瑞拉”",
+  "publisher": "雾港小说公司",
+  "language": "zh-Hans",
+  "generated_at": "2026-12-17T09:03:58+0800",
+  "reading_files": [
+    "正文/白银之城：焚尽灰姑娘.md",
+    "正文/白银之城：焚尽灰姑娘.txt",
+    "正文/白银之城：焚尽灰姑娘.docx"
+  ],
+  "stats": {
+    "main": {
+      "chars": 84054,
+      "han": 68382,
+      "han_plus_zh_punct": 77301
+    },
+    "appendix_casebooks": {
+      "chars": 22374,
+      "han": 18426,
+      "han_plus_zh_punct": 20672
+    },
+    "full_markdown": {
+      "chars": 106428,
+      "han": 86808,
+      "han_plus_zh_punct": 97973
+    },
+    "txt": {
+      "chars": 106081,
+      "han": 86808,
+      "han_plus_zh_punct": 98128
+    },
+    "numbered_chapters": 34,
+    "prologue": 1,
+    "casebooks": [
+      "red_herring_17: 17",
+      "city_cases: 30"
+    ],
+    "adult_intimacy_scenes": 4
+  },
+  "canon": {
+    "protagonist": "雾宁，女侦探",
+    "blood_relative": "海基，弟弟",
+    "third_person_limit": "雾宁，过去时",
+    "fa_suo_condition": "先天性心脏病，已植入机械仿生心脏，长期随诊用药；无体外维生器械"
+  },
+  "source_line_pieces": 37,
+  "manuscript_files_sha256": {
+    "interludes/city_cases.md": {
+      "sha256": "14c4486cfbba89c187607c9432fb69adbb10e28ede7de02d9f72e8c4a69a9fff",
+      "bytes": 37084
+    },
+    "interludes/red_herring_17.md": {
+      "sha256": "1f11b205ee900e03861f448c73a0088fcf48e4cc360d8b4de967f75a2dd43bbb",
+      "bytes": 28221
+    },
+    "vol1/00_prologue.md": {
+      "sha256": "178f8c0439295ac426e57d7a8e411302f5413beb2761998188d689c3356d11f5",
+      "bytes": 6292
+    },
+    "vol1/01_return.md": {
+      "sha256": "4e1926cb8c486decb0a134c0146d8fbecb921319df0f94c4a291977ecf6b5126",
+      "bytes": 6731
+    },
+    "vol1/ch02_five_bodies.md": {
+      "sha256": "003f6bbc1e6628b2f05679289ccedb9dd239e717e03d62c5d138b28ae37fe783",
+      "bytes": 6593
+    },
+    "vol1/ch03_three_chairs.md": {
+      "sha256": "a867322bc571131f61eb8634ff6f16cac38970463b311ee77c24f16fdd2bc05a",
+      "bytes": 6690
+    },
+    "vol1/ch04_tea_and_old_records.md": {
+      "sha256": "bd3818d76fd0d6bc8540183d1ac70ff682c9a27acc5154ea1c171dd1801c16a4",
+      "bytes": 6725
+    },
+    "vol2/ch05_alley_burning.md": {
+      "sha256": "3cdf89e76c460df12dd50ffdcd7a67db5cabc2d9512869feaee5c506845b1213",
+      "bytes": 6622
+    },
+    "vol2/ch06_stolen_evidence.md": {
+      "sha256": "ad5305579f32e2d7a01a83a9d8c07bb0a2b516a86a26efc55b9d1769a3cdceab",
+      "bytes": 6780
+    },
+    "vol2/ch07_flame_retardant.md": {
+      "sha256": "1a9c41343fcc6818c25bc84b07069cdfb662397ac1b77b06e48e8f4ab3b7bc13",
+      "bytes": 7297
+    },
+    "vol2/ch08_after_night_clinic.md": {
+      "sha256": "4918e833c7761e098ae79ed3ab944d6ffb3c2a190f2721cfd9860d7e28c9474d",
+      "bytes": 6891
+    },
+    "vol2/ch09_window_three.md": {
+      "sha256": "e5ef1281074bb5e217f5aef7c461e89c669eef7adbc4e12cc009afd61f8d881d",
+      "bytes": 7077
+    },
+    "vol2b/ch10_maid8345.md": {
+      "sha256": "b19aaa1914da76dbd66fc01c68980643f2468403141dc2951e7204116e34bd7c",
+      "bytes": 7785
+    },
+    "vol2b/ch11_respect.md": {
+      "sha256": "a8b09cbccedeb807d9cd5017f158aadba325f6e3f3ae6b8a7aace09d4819f1d0",
+      "bytes": 7551
+    },
+    "vol2b/ch12_queens_question.md": {
+      "sha256": "b1fcba5b753568700df1158812da1e0a38f208481cc3e68cfb4a8419d185be6f",
+      "bytes": 7248
+    },
+    "vol2b/ch13_wolf_blood.md": {
+      "sha256": "09eeb8a33ba73bf5483bdb350a94e900d5c15c3ca349c70f9fabb3057b78df08",
+      "bytes": 7306
+    },
+    "vol3/01_三张照片.md": {
+      "sha256": "2464ccf976416cac52be2c0e44636fe62dfb9a127073d989dd1a3484841adb26",
+      "bytes": 6206
+    },
+    "vol3/02_高跟鞋的脚步声.md": {
+      "sha256": "ecef1ced684673e159e587c9f7194c4febdd3c1fd21b7c2a5a9226cb16c0fcf4",
+      "bytes": 6250
+    },
+    "vol3/03_穿不进的水晶鞋.md": {
+      "sha256": "7e8744f6adbba123ef96acc945b7d3bf095619e38569759e60c62305b012aa42",
+      "bytes": 6045
+    },
+    "vol3/04_仲夏夜与更衣室.md": {
+      "sha256": "bc1f0d6e78747fb8f40cb60c3d2e49f3118cb4507b27a0af7650cfeb0252162d",
+      "bytes": 7099
+    },
+    "vol3/05_新星之死.md": {
+      "sha256": "ec79300c0bf00af5fa590b7a76784ba866c1ab1ffb84ee4d6fcd7291e3f6f54b",
+      "bytes": 5871
+    },
+    "vol3/06_无法结案的夜晚_R2.md": {
+      "sha256": "e4dca1a7d56343238c03c0f3e8897ebdfa0bba8bf7efad9f4e2095432d5795c6",
+      "bytes": 6576
+    },
+    "vol3/07_医务室里的白蚁.md": {
+      "sha256": "11d7eefaaa22941c7e3392409c2025c5fd3c118122f3657c520af907329d0a4d",
+      "bytes": 8379
+    },
+    "vol4/01_炉芯之前.md": {
+      "sha256": "8b8caeb3632ab75fcf7050cb6907a0607056c29cceebfeb4af9c9e35bab7b63a",
+      "bytes": 6697
+    },
+    "vol4/02_白蚁列车.md": {
+      "sha256": "911e36c7a359763094882860aa2ef25796a7a77aa87dfb1f697739348f4dd145",
+      "bytes": 7016
+    },
+    "vol4/03_炉芯.md": {
+      "sha256": "2f1622c4421da89ca51c7744825be24a221c00433806f7430d35aaedb05a0c24",
+      "bytes": 7041
+    },
+    "vol4/04_两种心跳.md": {
+      "sha256": "d1c77ec6bde5436452af61883457d2f5077027629613b9781750831cd5b4938f",
+      "bytes": 7214
+    },
+    "vol4/05_面包药与绷带.md": {
+      "sha256": "87b9487d8ab510c8f4266a8c068300b99b0dfa939bae004a7ea0301111dba3f3",
+      "bytes": 6301
+    },
+    "vol4/06_不赶时间的早晨.md": {
+      "sha256": "2f2412038e10bcacc53b54573e11b5892cc4e1ab4be392875baae4a054335c1b",
+      "bytes": 5527
+    },
+    "vol4b/ch28_空教堂里的偶像.md": {
+      "sha256": "0de6f831756abc7e54c69e1a89b4c7144e737e66eb5db8dfd9f4d64f0d0c8c86",
+      "bytes": 7647
+    },
+    "vol4b/ch29_被看见的圣女.md": {
+      "sha256": "e684f3b7d2f5b62f835460886f18095afa9d749b169c6601ef70c70122eb47a9",
+      "bytes": 7550
+    },
+    "vol4b/ch30_玻璃鞋外的孩子.md": {
+      "sha256": "596fe5351c0626738c7646df4cd301e0e32f86785c2f39b78736bf7fd2038e0e",
+      "bytes": 7389
+    },
+    "vol4b/ch31_不眠的舞者.md": {
+      "sha256": "ff2d60c6d4702b78ba4abd71750d55a6777ff2db2b20c244d46f885cc321898d",
+      "bytes": 7416
+    },
+    "vol4b/ch32_无字碑前.md": {
+      "sha256": "1900f8cf0b7dbefab9b32e5f92aeaf6f07f94b286cd4af3331d68cee726d5e4f",
+      "bytes": 6760
+    },
+    "vol4b/ch33_无染的睡着的人.md": {
+      "sha256": "52016ec4d783a93e9e3123b3d8bb2d4f301416e8fe3a351e857ac2019ca5cb05",
+      "bytes": 7960
+    },
+    "vol4b/ch35_醒来的人有名字.md": {
+      "sha256": "61b6a392f3098b5194ef8c37888b94b10d70919d84eea2508b9ebd5451a04adb",
+      "bytes": 7672
+    },
+    "vol4b/ch36_无染睡美人.md": {
+      "sha256": "147d909bafa196b60697263e1411923ea8020878d4f48d2a9cd4bf5a1052de47",
+      "bytes": 6284
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 5127,
+      "sha256": "9c8f95ef88dd915fcc2091fe8eeaf5fbc0b1b5cc6f3c5aa7db3bcf42104395df"
+    },
+    "制作档案/团队与流程.md": {
+      "bytes": 2905,
+      "sha256": "90b123c0726721eaab1dd786ea7f487756658279dc31171c6ce0938ab6538ef8"
+    },
+    "制作档案/源稿留档/interludes/city_cases.md": {
+      "bytes": 37084,
+      "sha256": "14c4486cfbba89c187607c9432fb69adbb10e28ede7de02d9f72e8c4a69a9fff"
+    },
+    "制作档案/源稿留档/interludes/red_herring_17.md": {
+      "bytes": 28221,
+      "sha256": "1f11b205ee900e03861f448c73a0088fcf48e4cc360d8b4de967f75a2dd43bbb"
+    },
+    "制作档案/源稿留档/vol1/00_prologue.md": {
+      "bytes": 6292,
+      "sha256": "178f8c0439295ac426e57d7a8e411302f5413beb2761998188d689c3356d11f5"
+    },
+    "制作档案/源稿留档/vol1/01_return.md": {
+      "bytes": 6731,
+      "sha256": "4e1926cb8c486decb0a134c0146d8fbecb921319df0f94c4a291977ecf6b5126"
+    },
+    "制作档案/源稿留档/vol1/ch02_five_bodies.md": {
+      "bytes": 6593,
+      "sha256": "003f6bbc1e6628b2f05679289ccedb9dd239e717e03d62c5d138b28ae37fe783"
+    },
+    "制作档案/源稿留档/vol1/ch03_three_chairs.md": {
+      "bytes": 6690,
+      "sha256": "a867322bc571131f61eb8634ff6f16cac38970463b311ee77c24f16fdd2bc05a"
+    },
+    "制作档案/源稿留档/vol1/ch04_tea_and_old_records.md": {
+      "bytes": 6725,
+      "sha256": "bd3818d76fd0d6bc8540183d1ac70ff682c9a27acc5154ea1c171dd1801c16a4"
+    },
+    "制作档案/源稿留档/vol2/ch05_alley_burning.md": {
+      "bytes": 6622,
+      "sha256": "3cdf89e76c460df12dd50ffdcd7a67db5cabc2d9512869feaee5c506845b1213"
+    },
+    "制作档案/源稿留档/vol2/ch06_stolen_evidence.md": {
+      "bytes": 6780,
+      "sha256": "ad5305579f32e2d7a01a83a9d8c07bb0a2b516a86a26efc55b9d1769a3cdceab"
+    },
+    "制作档案/源稿留档/vol2/ch07_flame_retardant.md": {
+      "bytes": 7297,
+      "sha256": "1a9c41343fcc6818c25bc84b07069cdfb662397ac1b77b06e48e8f4ab3b7bc13"
+    },
+    "制作档案/源稿留档/vol2/ch08_after_night_clinic.md": {
+      "bytes": 6891,
+      "sha256": "4918e833c7761e098ae79ed3ab944d6ffb3c2a190f2721cfd9860d7e28c9474d"
+    },
+    "制作档案/源稿留档/vol2/ch09_window_three.md": {
+      "bytes": 7077,
+      "sha256": "e5ef1281074bb5e217f5aef7c461e89c669eef7adbc4e12cc009afd61f8d881d"
+    },
+    "制作档案/源稿留档/vol2b/ch10_maid8345.md": {
+      "bytes": 7785,
+      "sha256": "b19aaa1914da76dbd66fc01c68980643f2468403141dc2951e7204116e34bd7c"
+    },
+    "制作档案/源稿留档/vol2b/ch11_respect.md": {
+      "bytes": 7551,
+      "sha256": "a8b09cbccedeb807d9cd5017f158aadba325f6e3f3ae6b8a7aace09d4819f1d0"
+    },
+    "制作档案/源稿留档/vol2b/ch12_queens_question.md": {
+      "bytes": 7248,
+      "sha256": "b1fcba5b753568700df1158812da1e0a38f208481cc3e68cfb4a8419d185be6f"
+    },
+    "制作档案/源稿留档/vol2b/ch13_wolf_blood.md": {
+      "bytes": 7306,
+      "sha256": "09eeb8a33ba73bf5483bdb350a94e900d5c15c3ca349c70f9fabb3057b78df08"
+    },
+    "制作档案/源稿留档/vol3/01_三张照片.md": {
+      "bytes": 6206,
+      "sha256": "2464ccf976416cac52be2c0e44636fe62dfb9a127073d989dd1a3484841adb26"
+    },
+    "制作档案/源稿留档/vol3/02_高跟鞋的脚步声.md": {
+      "bytes": 6250,
+      "sha256": "ecef1ced684673e159e587c9f7194c4febdd3c1fd21b7c2a5a9226cb16c0fcf4"
+    },
+    "制作档案/源稿留档/vol3/03_穿不进的水晶鞋.md": {
+      "bytes": 6045,
+      "sha256": "7e8744f6adbba123ef96acc945b7d3bf095619e38569759e60c62305b012aa42"
+    },
+    "制作档案/源稿留档/vol3/04_仲夏夜与更衣室.md": {
+      "bytes": 7099,
+      "sha256": "bc1f0d6e78747fb8f40cb60c3d2e49f3118cb4507b27a0af7650cfeb0252162d"
+    },
+    "制作档案/源稿留档/vol3/05_新星之死.md": {
+      "bytes": 5871,
+      "sha256": "ec79300c0bf00af5fa590b7a76784ba866c1ab1ffb84ee4d6fcd7291e3f6f54b"
+    },
+    "制作档案/源稿留档/vol3/06_无法结案的夜晚_R2.md": {
+      "bytes": 6576,
+      "sha256": "e4dca1a7d56343238c03c0f3e8897ebdfa0bba8bf7efad9f4e2095432d5795c6"
+    },
+    "制作档案/源稿留档/vol3/07_医务室里的白蚁.md": {
+      "bytes": 8379,
+      "sha256": "11d7eefaaa22941c7e3392409c2025c5fd3c118122f3657c520af907329d0a4d"
+    },
+    "制作档案/源稿留档/vol4/01_炉芯之前.md": {
+      "bytes": 6697,
+      "sha256": "8b8caeb3632ab75fcf7050cb6907a0607056c29cceebfeb4af9c9e35bab7b63a"
+    },
+    "制作档案/源稿留档/vol4/02_白蚁列车.md": {
+      "bytes": 7016,
+      "sha256": "911e36c7a359763094882860aa2ef25796a7a77aa87dfb1f697739348f4dd145"
+    },
+    "制作档案/源稿留档/vol4/03_炉芯.md": {
+      "bytes": 7041,
+      "sha256": "2f1622c4421da89ca51c7744825be24a221c00433806f7430d35aaedb05a0c24"
+    },
+    "制作档案/源稿留档/vol4/04_两种心跳.md": {
+      "bytes": 7214,
+      "sha256": "d1c77ec6bde5436452af61883457d2f5077027629613b9781750831cd5b4938f"
+    },
+    "制作档案/源稿留档/vol4/05_面包药与绷带.md": {
+      "bytes": 6301,
+      "sha256": "87b9487d8ab510c8f4266a8c068300b99b0dfa939bae004a7ea0301111dba3f3"
+    },
+    "制作档案/源稿留档/vol4/06_不赶时间的早晨.md": {
+      "bytes": 5527,
+      "sha256": "2f2412038e10bcacc53b54573e11b5892cc4e1ab4be392875baae4a054335c1b"
+    },
+    "制作档案/源稿留档/vol4b/ch28_空教堂里的偶像.md": {
+      "bytes": 7647,
+      "sha256": "0de6f831756abc7e54c69e1a89b4c7144e737e66eb5db8dfd9f4d64f0d0c8c86"
+    },
+    "制作档案/源稿留档/vol4b/ch29_被看见的圣女.md": {
+      "bytes": 7550,
+      "sha256": "e684f3b7d2f5b62f835460886f18095afa9d749b169c6601ef70c70122eb47a9"
+    },
+    "制作档案/源稿留档/vol4b/ch30_玻璃鞋外的孩子.md": {
+      "bytes": 7389,
+      "sha256": "596fe5351c0626738c7646df4cd301e0e32f86785c2f39b78736bf7fd2038e0e"
+    },
+    "制作档案/源稿留档/vol4b/ch31_不眠的舞者.md": {
+      "bytes": 7416,
+      "sha256": "ff2d60c6d4702b78ba4abd71750d55a6777ff2db2b20c244d46f885cc321898d"
+    },
+    "制作档案/源稿留档/vol4b/ch32_无字碑前.md": {
+      "bytes": 6760,
+      "sha256": "1900f8cf0b7dbefab9b32e5f92aeaf6f07f94b286cd4af3331d68cee726d5e4f"
+    },
+    "制作档案/源稿留档/vol4b/ch33_无染的睡着的人.md": {
+      "bytes": 7960,
+      "sha256": "52016ec4d783a93e9e3123b3d8bb2d4f301416e8fe3a351e857ac2019ca5cb05"
+    },
+    "制作档案/源稿留档/vol4b/ch35_醒来的人有名字.md": {
+      "bytes": 7672,
+      "sha256": "61b6a392f3098b5194ef8c37888b94b10d70919d84eea2508b9ebd5451a04adb"
+    },
+    "制作档案/源稿留档/vol4b/ch36_无染睡美人.md": {
+      "bytes": 6284,
+      "sha256": "147d909bafa196b60697263e1411923ea8020878d4f48d2a9cd4bf5a1052de47"
+    },
+    "制作档案/脚本与工具/assemble_novel.py": {
+      "bytes": 9631,
+      "sha256": "7c601ec2eeeefa7ae08a92bcbbf5b2e258fc2193c4a2b1bdbe07e445baa6c9fa"
+    },
+    "制作档案/脚本与工具/build_docx.py": {
+      "bytes": 6999,
+      "sha256": "1a49c369960703920e7d0d626c8f6fc1bf40b58f671bf879331e874edd377f68"
+    },
+    "正文/白银之城：焚尽灰姑娘.docx": {
+      "bytes": 200554,
+      "sha256": "4502056acc1ef4d845df0ccf54cbc2976f5d82a773b2ba5dcdf56347c09505f6"
+    },
+    "正文/白银之城：焚尽灰姑娘.md": {
+      "bytes": 313717,
+      "sha256": "06091f9175aedcec48434ebd386eefa7e77c1e9aea2e58d8b67b633ad7667bea"
+    },
+    "正文/白银之城：焚尽灰姑娘.txt": {
+      "bytes": 313613,
+      "sha256": "112f29b25906139396f7aae9ae66587d66b9ed22824e3d71f04e378acb18cee1"
+    },
+    "编辑记录/01_结构编辑审读.md": {
+      "bytes": 36435,
+      "sha256": "ecc24869790dac6770d28160f41ba84ed11e8efff75fa6318b6a87f9b3c6e730"
+    },
+    "编辑记录/02_连续性审校.md": {
+      "bytes": 27369,
+      "sha256": "b6f416d98b7b6629e4e5e116467c4e5df752d1eef9ba30b57a235171bc3e66a5"
+    },
+    "编辑记录/03_文字编辑报告.md": {
+      "bytes": 38767,
+      "sha256": "b85a733fe1fc0c2c75341d564cb255fd3acd2ca5087dd0aaa60889386f728b02"
+    },
+    "编辑记录/04_陌生读者盲测.md": {
+      "bytes": 36920,
+      "sha256": "4c4ea612ba0aa32f33e266417096f5ef62999ec005050658a01f0da149899d57"
+    },
+    "编辑记录/修订闭环.md": {
+      "bytes": 15473,
+      "sha256": "b0193378b7a9bea9293ad009ef9efff214561cf7152a82aea64748f40f1220e5"
+    },
+    "编辑记录/编辑原始台账/文字编辑_修订118条.tsv": {
+      "bytes": 58763,
+      "sha256": "33961197d48268659c774d03cb2a389ffcc8d1d92f4aeeab9e91ce715329b154"
+    },
+    "编辑记录/编辑原始台账/结构编辑_flags.tsv": {
+      "bytes": 22313,
+      "sha256": "647b8cfee06c18bfefe8508b1de9437bc47e5691608786d3caa8cadd8ee3993c"
+    },
+    "编辑记录/编辑原始台账/连续性_issues.tsv": {
+      "bytes": 11973,
+      "sha256": "18b6ff0052ae317630964a6798f4ff9dfb41227167e2c7549f62fa149e884599"
+    },
+    "附录/作者自述/interludes__author_note_case.md": {
+      "bytes": 18387,
+      "sha256": "a0a0ebc41bc7e0d39fe3c49a3bb6d9373fcafe7b074df63d3f053e20433a8051"
+    },
+    "附录/作者自述/vol1__author_note_an.md": {
+      "bytes": 2554,
+      "sha256": "2189e7826b92a72d869aed5e3dbc33571bef334d08838ff369e9ace01fffd121"
+    },
+    "附录/作者自述/vol1__author_note_an_2.md": {
+      "bytes": 5355,
+      "sha256": "4a240506f758a816858e3e3dad29049826050786f9b20b7de447ef87aea844bb"
+    },
+    "附录/作者自述/vol2__author_note_he.md": {
+      "bytes": 8846,
+      "sha256": "b3b88dc1e55614c1b1a00cc47c3ce596fa318249ec743db67dec538b46dbd591"
+    },
+    "附录/作者自述/vol2b__author_note_mo.md": {
+      "bytes": 10466,
+      "sha256": "a984f3bf1b8a7b8afda1fd5ab060653755ef6c3bd9633e0c40c4988798a3018c"
+    },
+    "附录/作者自述/vol3__author_note_shu.md": {
+      "bytes": 15875,
+      "sha256": "1a80197ac92e087762b24df08390d77181a6c16c0c80f6499dc35eb964244705"
+    },
+    "附录/作者自述/vol3__author_note_shu2.md": {
+      "bytes": 8109,
+      "sha256": "388fd64cbc9b7f6b4be5400f9bdda3cd952516b3d62d14c14bdd6f9494e93bdc"
+    },
+    "附录/作者自述/vol4__author_note_yao.md": {
+      "bytes": 12851,
+      "sha256": "429b51b59699835a089b6745b16f7f8fc76445ef81e05f8af0636690b55406da"
+    },
+    "附录/作者自述/vol4b__author_note_story.md": {
+      "bytes": 20149,
+      "sha256": "635a5913f3660c0830f9aa4f0a9b6988696caaaeb7236744b05e7b0b313e05ea"
+    },
+    "附录/考据底本/01_来源方法与版本局限.md": {
+      "bytes": 17389,
+      "sha256": "ef79c6136b6ac02a4c60f0e981b24058e87d569e4a722a97c5c54a27db528c63"
+    },
+    "附录/考据底本/02_主线卷宗.md": {
+      "bytes": 50435,
+      "sha256": "3974a7d44e8d8d19c94a8e6341c1686c5e304a5197eb3c48a71911e301e7230d"
+    },
+    "附录/考据底本/03_支线案件卷宗.md": {
+      "bytes": 42379,
+      "sha256": "171999cc136d637c802b73586d22277ba097c01131d8ce1ca9a3a4547f1c451d"
+    },
+    "附录/考据底本/04_角色活动卷宗.md": {
+      "bytes": 40252,
+      "sha256": "5b587f1c4b934687b975e4c3272cf31f4beed63181cafffda5947111df2022db"
+    },
+    "附录/考据底本/05_世界辞典.md": {
+      "bytes": 26647,
+      "sha256": "99e746f944654fc74e095f0772f03aa20a1dcd6f5d22e95e373e6501f12a8b25"
+    },
+    "附录/考据底本/06_案件单元清单.tsv": {
+      "bytes": 68910,
+      "sha256": "9dc977fc42e77095a6fe89a9746bb9a277f08df122213512b1109179df64941a"
+    },
+    "附录/考据底本/07_角色叙事单元清单.tsv": {
+      "bytes": 52552,
+      "sha256": "35f7b585c00a9ce7a0da9ac06331c3b9025b72b46703a5c3c6423b33dbf4005c"
+    },
+    "附录/考据底本/08_时间线.tsv": {
+      "bytes": 19143,
+      "sha256": "a5acf5f5860fea77b3d29b9b52a18a4da31df98279bd48e7f400a52acb832e52"
+    },
+    "附录/考据底本/09_术语表.tsv": {
+      "bytes": 24223,
+      "sha256": "669007e6d192095f1e43f75ded68292a2d5f2a3e42f342e9ba211eb97d1b319a"
+    },
+    "附录/设定与总纲/01_故事圣经.md": {
+      "bytes": 18961,
+      "sha256": "545f00edeb5a3be9cdf8de38361c45c7b84007f7bffee2fb04df8e701823e996"
+    },
+    "附录/设定与总纲/02_人物设定.md": {
+      "bytes": 13426,
+      "sha256": "ee5fc0df4df84bfa97921bc5cd41213754ff5b49524c1493705587a3fb06006f"
+    },
+    "附录/设定与总纲/03_世界与文风.md": {
+      "bytes": 10148,
+      "sha256": "8723d3a746ca2e384a73cdf3a21782dc8fb2996f978c2f752ba435d78e5cad54"
+    },
+    "附录/设定与总纲/04_全卷工作总纲.md": {
+      "bytes": 74632,
+      "sha256": "32dedf077cab3a4d2d83a1a25c02c0d5d56f2e81b690d1f300fe46bad25dce63"
+    },
+    "附录/设定与总纲/05_亲密线执行卡.md": {
+      "bytes": 15253,
+      "sha256": "be2784b1a78786e52dd59dbe822331ea8fa9d276b0885d23bd6d41979ff49da5"
+    },
+    "附录/设定与总纲/06_声纹与文风指南.md": {
+      "bytes": 10934,
+      "sha256": "3f9687b53cbd5e4f7665f2f8f7e5a40ce3734648e812b3b07b54668b8e254f0b"
+    },
+    "附录/设定与总纲/07_覆盖矩阵.tsv": {
+      "bytes": 41462,
+      "sha256": "468132b40e898034810645eb628951b7fbab0a6466ccf0a12c7284e7efe310e1"
+    },
+    "附录/设定与总纲/08_公司选题合同.md": {
+      "bytes": 4932,
+      "sha256": "d5aac73f49324d59bb82e31ffcec7c110fa360386a2d8fa94443ef01d0568195"
+    }
+  }
+}
