@@ -3,12 +3,13 @@
   "subtitle": "她们是“辛德瑞拉”",
   "publisher": "雾港小说公司",
   "language": "zh-Hans",
-  "generated_at": "2026-12-17T09:03:58+0800",
+  "generated_at": "2026-12-17",
   "reading_files": [
     "正文/白银之城：焚尽灰姑娘.md",
     "正文/白银之城：焚尽灰姑娘.txt",
     "正文/白银之城：焚尽灰姑娘.docx"
   ],
+  "disclaimer": "DISCLAIMER.md",
   "stats": {
     "main": {
       "chars": 84054,
@@ -196,9 +197,13 @@
     }
   },
   "files": {
+    "DISCLAIMER.md": {
+      "bytes": 26716,
+      "sha256": "da1b2a230688e2d2b24f7d849ca92cedf481fd939aa2a1bd3bff7288ab58089c"
+    },
     "README.md": {
-      "bytes": 5127,
-      "sha256": "9c8f95ef88dd915fcc2091fe8eeaf5fbc0b1b5cc6f3c5aa7db3bcf42104395df"
+      "bytes": 6088,
+      "sha256": "3ea7c45db3dbad12e1f1012d4144fa6b00f34aa34d36c13a170b70a4446c6a16"
     },
     "制作档案/团队与流程.md": {
       "bytes": 2905,
